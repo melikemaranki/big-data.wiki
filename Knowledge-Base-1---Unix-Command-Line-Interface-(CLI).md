@@ -1,0 +1,1 @@
+Yandex's Big Data Essentials: HDFS, MapReduce and Spark RDD course starts with bash command language. Since I am a linux user, I am familiar with bash. However, I will document what I've learnt to use this page as a reminder.
